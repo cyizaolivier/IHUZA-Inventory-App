@@ -32,7 +32,7 @@ The system is suitable for:
 - React.js
 - Vite
 - JavaScript (ES6+)
-- CSS**
+- CSS
 - pnpm
 - Git & GitHub
 
